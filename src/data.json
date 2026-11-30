@@ -1,6 +1,6 @@
 {
     "meta": {
-        "last_updated": "29.11.2026 23:30",
+        "last_updated": "30.11.2026 05:11",
         "season_start": "01.11.2026",
         "season_active": true
     },
@@ -49,13 +49,6 @@
             "hs_rate": 53.3,
             "score": 52.2,
             "history": [
-                {
-                    "date": "2026-10-31",
-                    "score": 0.1,
-                    "kda": 0.44,
-                    "kills": 360,
-                    "rounds": 31
-                },
                 {
                     "date": "2026-11-01",
                     "score": 0.0,
@@ -258,6 +251,13 @@
                     "kda": 0.87,
                     "kills": 285,
                     "rounds": 380
+                },
+                {
+                    "date": "2026-11-30",
+                    "score": 52.2,
+                    "kda": 0.87,
+                    "kills": 285,
+                    "rounds": 380
                 }
             ]
         },
@@ -288,13 +288,6 @@
             "hs_rate": 0,
             "score": 0.0,
             "history": [
-                {
-                    "date": "2026-10-31",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
                 {
                     "date": "2026-11-01",
                     "score": 0.0,
@@ -493,6 +486,13 @@
                 },
                 {
                     "date": "2026-11-29",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -528,13 +528,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-10-31",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-01",
                     "score": 0.0,
                     "kda": 0,
@@ -732,6 +725,13 @@
                 },
                 {
                     "date": "2026-11-29",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -767,13 +767,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-10-31",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-01",
                     "score": 0.0,
                     "kda": 0,
@@ -971,6 +964,13 @@
                 },
                 {
                     "date": "2026-11-29",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -1006,13 +1006,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-10-31",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-01",
                     "score": 0.0,
                     "kda": 0,
@@ -1210,6 +1203,13 @@
                 },
                 {
                     "date": "2026-11-29",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -1245,13 +1245,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-10-31",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-01",
                     "score": 0.0,
                     "kda": 0,
@@ -1449,6 +1442,13 @@
                 },
                 {
                     "date": "2026-11-29",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -1484,13 +1484,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-10-31",
-                    "score": 109.9,
-                    "kda": 1.24,
-                    "kills": 72,
-                    "rounds": 60
-                },
-                {
                     "date": "2026-11-01",
                     "score": 0.0,
                     "kda": 0,
@@ -1688,6 +1681,13 @@
                 },
                 {
                     "date": "2026-11-29",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,

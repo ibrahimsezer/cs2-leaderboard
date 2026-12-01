@@ -284,5 +284,31 @@
                 "value": "24"
             }
         ]
+    },
+    {
+        "season_id": "season-2026-11",
+        "season_name": "November 2026",
+        "year": "2026",
+        "winner": {
+            "name": "Dixe",
+            "avatar": "https://avatars.steamstatic.com/5c77178bc823239ac7ef6eb7b5a3d50ad49af9d8_full.jpg",
+            "stats": {
+                "rating": 52.2,
+                "kda": 0.87,
+                "impact": 100
+            }
+        },
+        "highlights": [
+            {
+                "title": "Most Kills",
+                "player": "Dixe",
+                "value": "285"
+            },
+            {
+                "title": "AWP King",
+                "player": "Dixe",
+                "value": "12"
+            }
+        ]
     }
 ]

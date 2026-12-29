@@ -1,6 +1,6 @@
 {
     "meta": {
-        "last_updated": "28.12.2026 15:08",
+        "last_updated": "29.12.2026 01:22",
         "season_start": "01.12.2026",
         "season_active": true
     },
@@ -9,70 +9,63 @@
             "name": "Dixe",
             "nickname": "Dixe",
             "avatar": "https://avatars.steamstatic.com/5c77178bc823239ac7ef6eb7b5a3d50ad49af9d8_full.jpg",
-            "kills": 415,
-            "deaths": 359,
+            "kills": 703,
+            "deaths": 585,
             "wins": 7,
-            "mvps": 19,
-            "damage": 63481,
-            "headshots": 183,
-            "rounds": 170,
-            "shots_fired": 6793,
+            "mvps": 23,
+            "damage": 104267,
+            "headshots": 312,
+            "rounds": 179,
+            "shots_fired": 10453,
             "shots_hit": 0,
             "bombs_planted": 9,
             "bombs_defused": 2,
-            "knife_kills": 4,
+            "knife_kills": 8,
             "blind_kills": 7,
             "money_earned": 506100,
             "broken_windows": 0,
             "fav_weapon": "M4A1",
-            "fav_weapon_kills": 49,
+            "fav_weapon_kills": 68,
             "weapons": {
-                "knife": 4,
+                "knife": 8,
                 "hegrenade": 4,
-                "glock": 10,
-                "deagle": 15,
-                "elite": 8,
-                "fiveseven": 4,
-                "xm1014": 8,
-                "mac10": 13,
-                "ump45": 6,
-                "p90": 12,
-                "awp": 23,
-                "ak47": 48,
-                "aug": 10,
-                "famas": 14,
-                "g3sg1": 10,
-                "m249": 15,
-                "hkp2000": 25,
-                "p250": 11,
-                "sg556": 17,
-                "scar20": 7,
-                "ssg08": 11,
-                "mp7": 13,
-                "mp9": 11,
-                "nova": 9,
-                "negev": 4,
-                "sawedoff": 4,
-                "bizon": 8,
-                "tec9": 2,
-                "mag7": 6,
-                "m4a1": 49,
-                "galilar": 13,
+                "glock": 18,
+                "deagle": 25,
+                "elite": 18,
+                "fiveseven": 10,
+                "xm1014": 17,
+                "mac10": 21,
+                "ump45": 13,
+                "p90": 18,
+                "awp": 41,
+                "ak47": 58,
+                "aug": 20,
+                "famas": 21,
+                "g3sg1": 22,
+                "m249": 29,
+                "hkp2000": 37,
+                "p250": 23,
+                "sg556": 34,
+                "scar20": 13,
+                "ssg08": 17,
+                "mp7": 27,
+                "mp9": 20,
+                "nova": 14,
+                "negev": 10,
+                "sawedoff": 10,
+                "bizon": 16,
+                "tec9": 8,
+                "mag7": 14,
+                "m4a1": 68,
+                "galilar": 20,
                 "molotov": 1,
-                "taser": 20
+                "taser": 28
             },
             "fav_map": "Dust2",
-            "kda": 1.16,
-            "hs_rate": 44.1,
-            "score": 217.3,
+            "kda": 1.2,
+            "hs_rate": 44.4,
+            "score": 329.1,
             "history": [
-                {
-                    "date": "2026-11-29",
-                    "score": 52.2,
-                    "kda": 0.87,
-                    "kills": 285,
-                    "rounds": 380
-                },
                 {
                     "date": "2026-11-30",
                     "score": 52.2,
@@ -275,6 +268,13 @@
                     "kda": 1.16,
                     "kills": 415,
                     "rounds": 170
+                },
+                {
+                    "date": "2026-12-29",
+                    "score": 329.1,
+                    "kda": 1.2,
+                    "kills": 703,
+                    "rounds": 179
                 }
             ]
         },
@@ -313,13 +313,6 @@
             "score": 110.2,
             "history": [
                 {
-                    "date": "2026-11-29",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
@@ -517,6 +510,13 @@
                 },
                 {
                     "date": "2026-12-28",
+                    "score": 110.2,
+                    "kda": 1.47,
+                    "kills": 25,
+                    "rounds": 24
+                },
+                {
+                    "date": "2026-12-29",
                     "score": 110.2,
                     "kda": 1.47,
                     "kills": 25,
@@ -552,13 +552,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-11-29",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
@@ -756,6 +749,13 @@
                 },
                 {
                     "date": "2026-12-28",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-12-29",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -791,13 +791,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-11-29",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
@@ -995,6 +988,13 @@
                 },
                 {
                     "date": "2026-12-28",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-12-29",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -1030,13 +1030,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-11-29",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
@@ -1234,6 +1227,13 @@
                 },
                 {
                     "date": "2026-12-28",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-12-29",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -1269,13 +1269,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-11-29",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
@@ -1473,6 +1466,13 @@
                 },
                 {
                     "date": "2026-12-28",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-12-29",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
@@ -1508,13 +1508,6 @@
             "score": 0.0,
             "history": [
                 {
-                    "date": "2026-11-29",
-                    "score": 0.0,
-                    "kda": 0,
-                    "kills": 0,
-                    "rounds": 0
-                },
-                {
                     "date": "2026-11-30",
                     "score": 0.0,
                     "kda": 0,
@@ -1712,6 +1705,13 @@
                 },
                 {
                     "date": "2026-12-28",
+                    "score": 0.0,
+                    "kda": 0,
+                    "kills": 0,
+                    "rounds": 0
+                },
+                {
+                    "date": "2026-12-29",
                     "score": 0.0,
                     "kda": 0,
                     "kills": 0,
